@@ -1,0 +1,14 @@
+openapi: 3.0.0
+info:
+  title: Camera Stream Service API
+  version: 1.0.0
+paths:
+  /video_feed:
+    get:
+      summary: Lấy luồng video
+  /api/toggle-ai:
+    post:
+      summary: Bật/Tắt AI
+  /health:
+    get:
+      summary: Kiểm tra trạng thái service
